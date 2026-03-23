@@ -1,0 +1,9 @@
+工程：bsphp.UniApp.car.Vue2（卡密 .ic 模式 + Vue2）
+父目录：BSPHP-Uniapp-DEMO
+
+与其它三个工程的差异摘要：
+1) vueVersion 为 "2"；无底部 TabBar，主界面为「卡密 / 机器码」双模式单页 + 登录后「控制面板」页。
+2) 主题色为青绿色（--theme-primary #00897b），与 Vue3 卡密工程（橙系）区分。
+3) utils/cardConfig.js 使用 appid=66666666 的 AppEn；账号工程为 8888888，两套密钥不可混用。
+4) 无图片验证码接口（卡模式接口集不包含 coode 图）；机器码存 bsphp_card_mc_v1，与账号工程存储键分离。
+5) npm install 安装 crypto-js、jsencrypt 后方可正常加密通信。

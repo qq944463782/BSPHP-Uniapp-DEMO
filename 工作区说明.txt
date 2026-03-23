@@ -1,0 +1,11 @@
+本目录：BSPHP-Uniapp-DEMO（四个 UniApp 工程的统一存放位置）
+
+子工程：
+- bsphp.UniApp.user.Vue2   账号模式 · Vue2
+- bsphp.UniApp.user.Vue3   账号模式 · Vue3
+- bsphp.UniApp.car.Vue2    卡密模式 · Vue2
+- bsphp.UniApp.car.Vue3    卡密模式 · Vue3
+
+使用方式：用 HBuilderX「文件 → 打开目录」选中上述任一子文件夹打开工程；不要只打开本根目录（根目录无单一 manifest）。
+
+各子工程内另有「配置备注.txt」说明与另外三个工程的差异。

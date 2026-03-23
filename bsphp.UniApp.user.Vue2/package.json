@@ -1,0 +1,10 @@
+{
+  "name": "bsphp-uniapp-user-vue2",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "crypto-js": "^4.2.0",
+    "jsencrypt": "^3.3.2"
+  },
+  "description": "使用 npm 安装依赖后，在 HBuilderX 中运行或按 uni-app 官方脚手架编译。crypto-js、jsencrypt 用于 BSPHP 请求加解密。"
+}

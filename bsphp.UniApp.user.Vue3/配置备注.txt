@@ -1,0 +1,10 @@
+工程：bsphp.UniApp.user.Vue3（账号模式 + Vue3）
+父目录：BSPHP-Uniapp-DEMO
+
+与 bsphp.UniApp.user.Vue2 的差异摘要：
+1) manifest.json 中 vueVersion 为 "3"；main.js 导出 createApp 且使用 createSSRApp，不可使用 new Vue。
+2) 依赖需包含 vue（见 package.json）；HBuilderX 创建 Vue3 项目时也会自带。
+3) 界面主色为紫色系（App.vue CSS 变量），tabBar.selectedColor 同步为 #7C4DFF；业务页与 Vue2 版一致。
+4) utils、pages 逻辑与 Vue2 账号工程相同；仅运行框架与主题不同。
+
+npm install 后运行；若仅拷贝文件，请在 HBuilderX 中选「Vue3 版本」创建空壳再替换源码亦可。

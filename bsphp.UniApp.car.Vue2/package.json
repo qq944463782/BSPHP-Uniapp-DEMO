@@ -1,0 +1,10 @@
+{
+  "name": "bsphp-uniapp-car-vue2",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "crypto-js": "^4.2.0",
+    "jsencrypt": "^3.3.2"
+  },
+  "description": "卡密模式依赖 crypto-js、jsencrypt；与账号工程使用不同 AppEn 配置（见 utils/cardConfig.js）。"
+}

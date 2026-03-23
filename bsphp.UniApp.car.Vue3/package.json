@@ -1,0 +1,11 @@
+{
+  "name": "bsphp-uniapp-car-vue3",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "crypto-js": "^4.2.0",
+    "jsencrypt": "^3.3.2",
+    "vue": "^3.4.21"
+  },
+  "description": "Vue3 卡密工程；manifest vueVersion=3；配置与 Vue2 卡密相同，仅主题与入口不同。"
+}

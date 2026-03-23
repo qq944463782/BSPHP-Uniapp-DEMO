@@ -1,0 +1,54 @@
+{
+  "pages": [
+    {
+      "path": "pages/auth/auth",
+      "style": {
+        "navigationBarTitleText": "认证",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/main/home",
+      "style": {
+        "navigationBarTitleText": "首页"
+      }
+    },
+    {
+      "path": "pages/main/cart",
+      "style": {
+        "navigationBarTitleText": "购物车"
+      }
+    },
+    {
+      "path": "pages/main/profile",
+      "style": {
+        "navigationBarTitleText": "我的"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "BSPHP",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#7A7E83",
+    "selectedColor": "#7C4DFF",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/main/home",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/main/cart",
+        "text": "购物车"
+      },
+      {
+        "pagePath": "pages/main/profile",
+        "text": "我的"
+      }
+    ]
+  }
+}

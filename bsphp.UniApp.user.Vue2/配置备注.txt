@@ -1,0 +1,11 @@
+工程：bsphp.UniApp.user.Vue2（账号模式 + Vue2）
+父目录：BSPHP-Uniapp-DEMO（四个工程的统一工作区根路径）
+
+与其它三个工程的差异摘要：
+1) manifest.json 中 vueVersion 为 "2"，入口为 main.js + new Vue。
+2) 界面主色为蓝色系（App.vue 中 CSS 变量 --theme-primary / 渐变），与 Vue3 账号工程（紫系）区分。
+3) pages.json 里 tabBar.selectedColor 与主题一致。
+4) 业务与「卡密模式」工程完全无关：utils/userConfig.js 使用账号应用 appid=8888888 的 AppEn 地址与密钥；卡密工程使用另一套 appid=66666666。
+5) 依赖：需在本目录执行 npm install，以使用 crypto-js、jsencrypt（加密通信必填）。
+
+运行：用 HBuilderX 打开本文件夹，选择运行到浏览器或模拟器；若报找不到模块，先 npm install。

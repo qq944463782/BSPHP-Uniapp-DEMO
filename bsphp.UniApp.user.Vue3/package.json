@@ -1,0 +1,11 @@
+{
+  "name": "bsphp-uniapp-user-vue3",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "crypto-js": "^4.2.0",
+    "jsencrypt": "^3.3.2",
+    "vue": "^3.4.21"
+  },
+  "description": "Vue3 须 manifest 中 vueVersion=3；依赖含 vue。其余业务与 Vue2 账号工程相同。"
+}

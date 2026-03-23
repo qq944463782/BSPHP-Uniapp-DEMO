@@ -1,0 +1,8 @@
+工程：bsphp.UniApp.car.Vue3（卡密 .ic 模式 + Vue3）
+父目录：BSPHP-Uniapp-DEMO
+
+与 bsphp.UniApp.car.Vue2 的差异摘要：
+1) vueVersion 为 "3"；main.js 使用 createSSRApp。
+2) 主题色为橙色系（App.vue），与 Vue2 卡密青绿主题区分。
+3) pages、utils 与 Vue2 卡密工程一致；cardConfig 仍为 appid=66666666。
+4) package.json 增加 vue 依赖；需 npm install。
